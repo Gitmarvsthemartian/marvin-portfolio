@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* src/index.css */
+.home-bg {
+  background-image: url('./assets/-portfolio-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+body{
+  color: white;
+  margin: 0;
+}
+.img-logo{
+  width: 40%;
+}
+.width-section{
+  width: 1200px;
+  margin: 0 auto;
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 20px 20px;
+}
+/* Sa iyong CSS file */
+.slick-list {
+  overflow: visible; /* Para makita ang spacing sa dulo */
+}
+
+.slick-slide > div {
+  margin: 0 15px; /* 25px sa bawat side = 50px gap */
+}
+img.rounded-lg.border-2.border-red-500.hover\:scale-105.transition.w-full.h-auto.focus\:outline-none{
+  border-color: rgba(255, 255, 255, 0.0);
+}
